@@ -1,0 +1,83 @@
+body{
+font-family: Arial, sans-serif;
+background:#948686;
+margin:0;
+padding:0;
+}
+
+.contenedor{
+width:90%;
+max-width:30rem;
+margin:5rem auto;
+}
+
+.titulo{
+text-align:center;
+text-shadow:0.2rem 0.2rem 0.3rem #8a1515;
+}
+
+.caja{
+background:#fff;
+padding:2rem;
+box-shadow:0 0 1rem rgba(0,0,0,0.2);
+}
+
+label{
+display:block;
+margin-top:1rem;
+}
+
+input{
+width:100%;
+padding:0.5rem;
+margin-top:0.5rem;
+}
+
+input[type="submit"]{
+margin-top:1.5rem;
+background:#8a0909;
+color:rgb(128, 35, 35);
+border:none;
+cursor:pointer;
+}
+
+.enlace{
+text-align:center;
+margin-top:1rem;
+}
+.menu{
+background:#9e1a1a;
+padding:1rem;
+}
+
+.menu nav{
+display:flex;
+flex-wrap:wrap;
+gap:1rem;
+justify-content:center;
+}
+
+.menu a{
+color:white;
+text-decoration:none;
+font-size:1rem;
+}
+
+.imagen{
+width:100%;
+margin:1.5rem 0;
+box-shadow:0 0 1rem rgba(0,0,0,0.3);
+}
+.autor{
+display:flex;
+flex-wrap:wrap;
+gap:1.5rem;
+align-items:center;
+margin-bottom:2rem;
+}
+
+.foto{
+width:10rem;
+border-radius:1rem;
+box-shadow:0 0 1rem rgba(0,0,0,0.3);
+}
